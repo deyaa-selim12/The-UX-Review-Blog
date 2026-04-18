@@ -1,0 +1,214 @@
+ /* Extra small devices (phones, 600px and down) */
+ div.home-containar section.section1 {
+     margin-top: 18%;
+ }
+
+ .xsm-100 {
+     width: 100%;
+ }
+
+ .xsm-50 {
+     width: 50%;
+ }
+
+ .xsm-33 {
+     width: 33.33%;
+ }
+
+ .xsm-25 {
+     width: 25%;
+ }
+
+ .xsm-20 {
+     width: 20%;
+ }
+
+ .xss-65 {
+     width: 65%;
+ }
+
+ /* Small devices (portrait tablets and large phones, 600px and up) */
+ @media screen and (min-width: 600px) {
+
+     .sm-100 {
+         width: 100%;
+     }
+
+     .sm-50 {
+         width: 50%;
+     }
+
+     .sm-33 {
+         width: 33.33%;
+     }
+
+     .sm-25 {
+         width: 25%;
+     }
+
+     .sm-20 {
+         width: 20%;
+     }
+ }
+
+ /* Medium devices (landscape tablets, 768px and up) */
+ @media screen and (min-width: 768px) {
+     div.home-containar section.section1 {
+         margin-top: 12%;
+     }
+
+     .md-100 {
+         width: 100%;
+     }
+
+     .md-50 {
+         width: 50%;
+     }
+
+     .md-33 {
+         width: 33.33%;
+     }
+
+     .md-25 {
+         width: 25%;
+     }
+
+     .md-20 {
+         width: 20%;
+     }
+ }
+
+ /* Large devices (laptops/desktops, 992px and up) */
+ @media screen and (min-width: 992px) {
+
+     .lg-100 {
+         width: 100%;
+     }
+
+     .lg-50 {
+         width: 50%;
+     }
+
+     .lg-33 {
+         width: 33.33%;
+     }
+
+     .lg-25 {
+         width: 25%;
+     }
+
+     .lg-20 {
+         width: 20%;
+     }
+ }
+
+ /* Extra large devices (large laptops and desktops, 1200px and up) */
+ @media screen and (min-width: 1200px) {
+     div.home-containar {
+         height: 105vh;
+     }
+
+     div.nav span.icon {
+         display: none;
+     }
+
+     div.nav-list {
+         display: flex;
+         justify-content: space-between;
+         gap: 20px;
+         align-items: baseline;
+         font-size: 18px;
+     }
+
+     section.section1 {
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+     }
+
+     section.section2 .container2 {
+         display: flex;
+         flex-direction: row;
+         gap: 20px;
+     }
+
+
+     section.section2 .container2 div.articles {
+         width: 65%;
+
+     }
+
+     main .art1 article.art {
+         display: flex;
+         flex-direction: column;
+         gap: 20px;
+     }
+
+     div.art-cont {
+         display: flex;
+         flex-direction: row;
+         gap: 20px;
+     }
+
+     main .art1 article.art .image span.up {
+         right: 15%;
+     }
+
+     section.section2 .container2 .containar3 .cared1 {
+         margin-top: 40px;
+         position: sticky;
+         top: 0;
+
+     }
+
+     section.section2 .container2 .containar3 .outter {
+         height: 50%;
+     }
+
+     main .containar-sec3 {
+         flex-direction: row;
+     }
+
+     span.auth {
+         top: 5%;
+         right: 5%;
+     }
+
+     div.join {
+         flex-direction: row;
+         gap: 20px;
+     }
+
+     div.con-foot {
+         flex-direction: row;
+     }
+
+     div.ccc {
+         flex-direction: row;
+         justify-content: space-between;
+         justify-content: baseline;
+     }
+
+
+
+
+     .xl-100 {
+         width: 100%;
+     }
+
+     .xl-50 {
+         width: 50%;
+     }
+
+     .xl-33 {
+         width: 33.33%;
+     }
+
+     .xl-25 {
+         width: 25%;
+     }
+
+     .xl-20 {
+         width: 20%;
+     }
+ }
